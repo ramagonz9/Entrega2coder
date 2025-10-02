@@ -1,0 +1,26 @@
+/* diseño basico */
+body { font-family: Arial, sans-serif; background-color: #f4f4f9; display: flex; justify-content: center; padding: 20px; }
+.contenedor { background-color: #ffffff; padding: 30px; border-radius: 8px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); max-width: 600px; }
+h1 { text-align: center; color: #2c3e50; }
+
+/* formulario */
+#formulario-tarea { display: flex; gap: 10px; margin-bottom: 20px; }
+#input-tarea { flex-grow: 1; padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+.btn-agregar { background-color: #3498db; color: white; border: none; padding: 10px 15px; border-radius: 4px; cursor: pointer; }
+.btn-agregar:hover { background-color: #2980b9; }
+
+/* lista de Tareas */
+#lista-tareas { list-style: none; padding: 0; }
+#lista-tareas li { 
+    display: flex; justify-content: space-between; align-items: center; 
+    padding: 10px; margin-bottom: 8px; 
+    background-color: #ecf0f1; border-left: 5px solid #3498db; 
+    border-radius: 4px;
+}
+
+/* botón de Eliminar */
+#lista-tareas button {
+    background-color: #e74c3c; color: white; border: none; 
+    padding: 5px 10px; border-radius: 4px; cursor: pointer;
+}
+#lista-tareas button:hover { background-color: #c0392b; }
